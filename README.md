@@ -27,7 +27,7 @@ The **14B tier** of godcoder: the public `qwen2.5:14b` base with the godcoder id
 **1. Published on Ollama — one command (recommended):**
 
 ```bash
-ollama run redwingedfalcon05-del/godcoder-14b
+ollama run redwingedfalcon05/godcoder-14b
 ```
 
 **2. Build it yourself from this repo:**
